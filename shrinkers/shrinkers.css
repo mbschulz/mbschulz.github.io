@@ -181,6 +181,22 @@
 
 
 
+ .g1e0-P3 {
+    width: 100%;
+    padding-top: 90%;
+    background-image: url("g1e0-P3-thumb.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+#g1e0-P3-play:checked ~ .g1e0-P3,
+#g1e0-P3-pause:checked ~ .g1e0-P3 {
+    background-image: url("https://github.com/mbschulz/GAG-assets/releases/download/shrinkers/g1e0-P3-spr.png");
+    animation: S3F60 2.0s steps(60) infinite;
+}
+#g1e0-P3-pause:checked ~ .g1e0-P3 {
+    animation-play-state: paused;
+}
+
 .g3e0-C3 {
     width: 100%;
     padding-top: 90%;

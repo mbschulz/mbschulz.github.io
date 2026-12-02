@@ -181,7 +181,7 @@
 
 
 
- .g1e0-P3 {
+.g1e0-P3 {
     width: 100%;
     padding-top: 90%;
     background-image: url("g1e0-P3-thumb.png");
@@ -244,4 +244,22 @@
 #g7e0-C4-pause:checked ~ .g7e0-C4 {
     animation-play-state: paused;
 }
+
+
+.g14e0-P7 {
+    width: 100%;
+    padding-top: 66.6%;
+    background-image: url("g14e0-P7-thumb.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+#g14e0-P7-play:checked ~ .g14e0-P7,
+#g14e0-P7-pause:checked ~ .g14e0-P7 {
+    background-image: url("https://github.com/mbschulz/GAG-assets/releases/download/shrinkers/g14e0-P7-spr.png");
+    animation: S7F25 0.8s steps(25) infinite;
+}
+#g14e0-P7-pause:checked ~ .g14e0-P7 {
+    animation-play-state: paused;
+}
+
 

@@ -78,6 +78,70 @@
     animation-play-state: paused;
 }
 
+.g6e1-A3 {
+    width: 100%;
+    padding-top: 100%;
+    background-image: url("g6e1-A3-thumb.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+#g6e1-A3-play:checked ~ .g6e1-A3,
+#g6e1-A3-pause:checked ~ .g6e1-A3 {
+    background-image: url("https://github.com/mbschulz/GAG-assets/releases/download/shrinkers/g6e1-A3-spr.png");
+    animation: S3F60 2.0s steps(60) infinite;
+}
+#g6e1-A3-pause:checked ~ .g6e1-A3 {
+    animation-play-state: paused;
+}
+
+.g8e1-A4 {
+    width: 100%;
+    padding-top: 100%;
+    background-image: url("g8e1-A4-thumb.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+#g8e1-A4-play:checked ~ .g8e1-A4,
+#g8e1-A4-pause:checked ~ .g8e1-A4 {
+    background-image: url("https://github.com/mbschulz/GAG-assets/releases/download/shrinkers/g8e1-A4-spr.png");
+    animation: S4F45 1.5s steps(45) infinite;
+}
+#g8e1-A4-pause:checked ~ .g8e1-A4 {
+    animation-play-state: paused;
+}
+
+.g10e1-A5 {
+    width: 100%;
+    padding-top: 100%;
+    background-image: url("g10e1-A5-thumb.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+#g10e1-A5-play:checked ~ .g10e1-A5,
+#g10e1-A5-pause:checked ~ .g10e1-A5 {
+    background-image: url("https://github.com/mbschulz/GAG-assets/releases/download/shrinkers/g10e1-A5-spr.png");
+    animation: S5F36 1.2s steps(36) infinite;
+}
+#g10e1-A5-pause:checked ~ .g10e1-A5 {
+    animation-play-state: paused;
+}
+
+.g12e1-A6 {
+    width: 100%;
+    padding-top: 100%;
+    background-image: url("g12e1-A6-thumb.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+#g12e1-A6-play:checked ~ .g12e1-A6,
+#g12e1-A6-pause:checked ~ .g12e1-A6 {
+    background-image: url("https://github.com/mbschulz/GAG-assets/releases/download/shrinkers/g12e1-A6-spr.png");
+    animation: S6F30 1.0s steps(30) infinite;
+}
+#g12e1-A6-pause:checked ~ .g12e1-A6 {
+    animation-play-state: paused;
+}
+
 
 .g1e2-P2 {
     width: 100%;

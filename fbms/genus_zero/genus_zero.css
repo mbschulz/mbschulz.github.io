@@ -556,15 +556,36 @@
 }
 #g0b61-play:checked ~ .g0b61,
 #g0b61-pause:checked ~ .g0b61 {
-	background-image: url("../../images/frontsphere.svg"), 
-    url("https://github.com/mbschulz/GAG-assets/releases/download/genus_zero/g0b61-C1-spr.png"), 
-    url("../../images/backsphere.svg");
-	background-size: 100%, 200%, 100%;
-	animation: C1F180y 3.0s steps(90) infinite, C1F180x 6.0s steps(2) infinite;
+    background-image: url("../../images/frontsphere.svg"),
+        url("https://github.com/mbschulz/GAG-assets/releases/download/genus_zero/g0b61-C1-spr.webp"),
+        url("../../images/backsphere.svg");
+    background-size: 100%, 1200% 1500%, 100%;
+    animation: C1F180x12 0.4s steps(12) infinite,
+               C1F180y15 6.0s steps(15) infinite;
 }
 #g0b61-pause:checked ~ .g0b61 {
 	animation-play-state: paused;
 }
 
+.g0b13-C1 {
+	width: 100%;
+	padding-top: 100%;
+	background-image: url("../../images/frontsphere.svg"), url("g0b13-C1-thumb.png"), url("../../images/backsphere.svg");
+	background-size: 100%, 100%, 100%;
+	background-repeat: no-repeat;
+	background-position: center;
+}
+#g0b13-C1-play:checked ~ .g0b13-C1,
+#g0b13-C1-pause:checked ~ .g0b13-C1 {
+    background-image: url("../../images/frontsphere.svg"),
+        url("https://github.com/mbschulz/GAG-assets/releases/download/genus_zero/g0b13-C1-spr.webp"),
+        url("../../images/backsphere.svg");
+    background-size: 100%, 1200% 1500%, 100%;
+    animation: C1F180x12 0.4s steps(12) infinite,
+               C1F180y15 6.0s steps(15) infinite;
+}
+#g0b13-C1-pause:checked ~ .g0b13-C1 {
+	animation-play-state: paused;
+}
 
  

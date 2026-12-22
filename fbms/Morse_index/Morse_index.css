@@ -69,16 +69,16 @@
 .g1b1-i1 {
     width: 100%;
 padding-top: 100%;
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i1-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i1-spr.webp"), url("../../images/backsphere.svg");
 background-size: 100%, 100%, 100%;
 background-repeat: no-repeat, no-repeat, no-repeat;
 }
 #g1b1-i1-play:checked ~ .g1b1-i1 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i1-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i1-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 }
 #g1b1-i1-pause:checked ~ .g1b1-i1 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i1-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i1-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 animation-play-state:paused;
 }
@@ -86,16 +86,16 @@ animation-play-state:paused;
 .g1b1-i2 {
     width: 100%;
 padding-top: 100%;
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i2-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i2-spr.webp"), url("../../images/backsphere.svg");
 background-size: 100%, 100%, 100%;
 background-repeat: no-repeat, no-repeat, no-repeat;
 }
 #g1b1-i2-play:checked ~ .g1b1-i2 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i2-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i2-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 }
 #g1b1-i2-pause:checked ~ .g1b1-i2 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i2-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i2-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 animation-play-state:paused;
 }
@@ -103,16 +103,16 @@ animation-play-state:paused;
 .g1b1-i3 {
     width: 100%;
 padding-top: 100%;
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i3-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i3-spr.webp"), url("../../images/backsphere.svg");
 background-size: 100%, 100%, 100%;
 background-repeat: no-repeat, no-repeat, no-repeat;
 }
 #g1b1-i3-play:checked ~ .g1b1-i3 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i3-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i3-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 }
 #g1b1-i3-pause:checked ~ .g1b1-i3 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i3-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i3-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 animation-play-state:paused;
 }
@@ -120,16 +120,16 @@ animation-play-state:paused;
 .g1b1-i4 {
     width: 100%;
 padding-top: 100%;
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i4-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i4-spr.webp"), url("../../images/backsphere.svg");
 background-size: 100%, 100%, 100%;
 background-repeat: no-repeat, no-repeat, no-repeat;
 }
 #g1b1-i4-play:checked ~ .g1b1-i4 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i4-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i4-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 }
 #g1b1-i4-pause:checked ~ .g1b1-i4 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i4-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i4-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 animation-play-state:paused;
 }
@@ -137,16 +137,56 @@ animation-play-state:paused;
 .g1b1-i5 {
     width: 100%;
 padding-top: 100%;
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i5-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i5-spr.webp"), url("../../images/backsphere.svg");
 background-size: 100%, 100%, 100%;
 background-repeat: no-repeat, no-repeat, no-repeat;
 }
 #g1b1-i5-play:checked ~ .g1b1-i5 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i5-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i5-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 }
 #g1b1-i5-pause:checked ~ .g1b1-i5 {
-background-image: url("../../images/frontsphere.svg"), url("g1b1-i5-spr.png"), url("../../images/backsphere.svg");
+background-image: url("../../images/frontsphere.svg"), url("g1b1-i5-spr.webp"), url("../../images/backsphere.svg");
 animation: C12F15 1.25s steps(15) infinite alternate;
 animation-play-state:paused;
+}
+
+
+
+/* Genus one critical catenoid */
+.g1b2-i1 { --g1b2-strip: url("g1b2-i1-spr.webp"); }
+.g1b2-i2 { --g1b2-strip: url("g1b2-i2-spr.webp"); }
+.g1b2-i3 { --g1b2-strip: url("g1b2-i3-spr.webp"); }
+.g1b2-i4 { --g1b2-strip: url("g1b2-i4-spr.webp"); }
+.g1b2-i5 { --g1b2-strip: url("g1b2-i5-spr.webp"); }
+.g1b2-i6 { --g1b2-strip: url("g1b2-i6-spr.webp"); }
+
+.g1b2 {
+	width: 100%;
+	padding-top: 100%;
+	background-image: url("../../images/frontsphere.svg"), var(--g1b2-strip), url("../../images/backsphere.svg");
+	background-size: 100% auto;
+	background-repeat: no-repeat;
+	background-position: 0 0, 0 0, 0 0; 
+}
+
+@keyframes g1b2-sweep {
+	from { background-position: 0 0, 0 0%, 0 0; }
+	to   { background-position: 0 0, 0 100%, 0 0; }
+}
+
+.play:checked ~ .g1b2,
+input[id$="-pause"]:checked ~ .g1b2 {
+	animation: g1b2-sweep 1.25s steps(15, jump-none) infinite alternate;
+}
+
+input[id$="-pause"]:checked ~ .g1b2 {
+	animation-play-state: paused;
+}
+
+.g1b2-parity {
+	white-space: nowrap;
+	font-family: monospace;
+	font-size: 1em;
+	letter-spacing: 0.06em;
 }

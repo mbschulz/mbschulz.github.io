@@ -160,7 +160,6 @@ animation-play-state:paused;
 .g1b2-i4 { --g1b2-strip: url("g1b2-i4-spr.webp"); }
 .g1b2-i5 { --g1b2-strip: url("g1b2-i5-spr.webp"); }
 .g1b2-i6 { --g1b2-strip: url("g1b2-i6-spr.webp"); }
-
 .g1b2 {
 	width: 100%;
 	padding-top: 100%;
@@ -169,22 +168,47 @@ animation-play-state:paused;
 	background-repeat: no-repeat;
 	background-position: 0 0, 0 0, 0 0; 
 }
-
 @keyframes g1b2-sweep {
 	from { background-position: 0 0, 0 0%, 0 0; }
 	to   { background-position: 0 0, 0 100%, 0 0; }
 }
-
 .play:checked ~ .g1b2,
 input[id$="-pause"]:checked ~ .g1b2 {
 	animation: g1b2-sweep 1.25s steps(15, jump-none) infinite alternate;
 }
-
 input[id$="-pause"]:checked ~ .g1b2 {
 	animation-play-state: paused;
 }
-
 .g1b2-parity {
+	white-space: nowrap;
+	font-family: monospace;
+	font-size: 1em;
+	letter-spacing: 0.06em;
+}
+
+/* Free boundary minimal trinoid */
+.g0b3-i1 { --g0b3-strip: url("g0b3-i1-spr.webp"); }
+.g0b3-i2 { --g0b3-strip: url("g0b3-i2-spr.webp"); }
+.g0b3-i3 { --g0b3-strip: url("g0b3-i3-spr.webp"); }
+.g0b3-i4 { --g0b3-strip: url("g0b3-i4-spr.webp"); }
+.g0b3-i5 { --g0b3-strip: url("g0b3-i5-spr.webp"); }
+.g0b3-i6 { --g0b3-strip: url("g0b3-i6-spr.webp"); }
+.g0b3 {
+	width: 100%;
+	padding-top: 100%;
+	background-image: url("../../images/frontsphere.svg"), var(--g0b3-strip), url("../../images/backsphere.svg");
+	background-size: 100% auto;
+	background-repeat: no-repeat;
+	background-position: 0 0, 0 50%, 0 0;
+}
+.play:checked ~ .g0b3,
+input[id$="-pause"]:checked ~ .g0b3 {
+	animation: g1b2-sweep 1.25s steps(15, jump-none) infinite alternate;
+}
+input[id$="-pause"]:checked ~ .g0b3 {
+	animation-play-state: paused;
+}
+.g0b3-parity {
 	white-space: nowrap;
 	font-family: monospace;
 	font-size: 1em;
